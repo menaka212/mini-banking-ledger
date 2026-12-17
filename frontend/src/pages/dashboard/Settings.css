@@ -1,0 +1,371 @@
+
+/* Settings Page */
+.settings-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.settings-header h1 {
+  margin: 0 0 8px;
+  color: var(--text-primary);
+  font-size: 26px;
+}
+
+.settings-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.save-settings-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0d9488;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-settings-button:hover {
+  background: #0f766e;
+}
+
+.settings-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border: 1px solid #b7e8d5;
+  border-radius: 8px;
+  background: #e9f8f0;
+  color: #16845a;
+  font-size: 13px;
+}
+
+.settings-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.settings-section {
+  padding: 25px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.settings-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.settings-section-heading h2 {
+  margin: 0 0 5px;
+  color: var(--text-primary);
+  font-size: 16px;
+}
+
+.settings-section-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.settings-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+}
+
+.security-icon {
+  color: #6478db;
+  background: #edf0ff;
+}
+
+.notification-icon {
+  color: #9b59b6;
+  background: #f6eaff;
+}
+
+.appearance-icon {
+  color: #b7791f;
+  background: #fff5df;
+}
+
+.privacy-icon {
+  color: #0d9488;
+  background: #e6f7f5;
+}
+
+.settings-subheading {
+  margin: 0 0 4px;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-field label {
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  outline: none;
+  background: var(--app-bg);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.settings-field input::placeholder {
+  color: var(--text-secondary);
+}
+
+.settings-field input:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.password-input-wrapper {
+  position: relative;
+}
+
+.password-input-wrapper input {
+  padding-right: 45px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.security-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 8px;
+  background: var(--app-bg);
+  color: #6478db;
+}
+
+.security-info p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.security-session {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  color: #0d9488;
+}
+
+.security-session strong {
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.security-session p {
+  margin: 5px 0 8px;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.session-status {
+  color: #0d9488;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.notification-options {
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.notification-row:last-child {
+  border-bottom: none;
+}
+
+.notification-row strong {
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.notification-row p {
+  margin: 5px 0 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.notification-row input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #0d9488;
+  cursor: pointer;
+}
+
+.theme-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--card-bg);
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.theme-option span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.theme-option strong {
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.theme-option small {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.selected-theme {
+  border: 1px solid #0d9488;
+  background: rgba(13, 148, 136, 0.08);
+  color: #0d9488;
+}
+
+.privacy-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 17px;
+  padding: 13px;
+  border-radius: 8px;
+  background: var(--app-bg);
+  color: #0d9488;
+}
+
+.privacy-info strong {
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.privacy-info p {
+  margin: 5px 0 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.settings-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+@media (max-width: 850px) {
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 24px 16px;
+  }
+
+  .settings-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-header .save-settings-button,
+  .settings-footer .save-settings-button {
+    width: 100%;
+  }
+
+  .settings-section {
+    padding: 19px;
+  }
+}

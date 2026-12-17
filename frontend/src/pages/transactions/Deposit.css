@@ -1,0 +1,228 @@
+
+.transaction-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.back-button:hover {
+  color: #0f766e;
+}
+
+.transaction-page-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.transaction-page-header h1 {
+  font-size: 26px;
+  color: #172033;
+  margin: 0 0 6px;
+}
+
+.transaction-page-header p {
+  color: #8792a5;
+  margin: 0;
+  font-size: 14px;
+}
+
+.transaction-form {
+  max-width: 600px;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e9edf3;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-form label {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.transaction-form select,
+.transaction-form input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce2ea;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  color: #344054;
+  background: #ffffff;
+}
+
+.transaction-form select:focus,
+.transaction-form input:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.amount-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 14px;
+  border: 1px solid #dce2ea;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.amount-input-wrapper:focus-within {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.amount-input-wrapper input {
+  border: none;
+  box-shadow: none;
+}
+
+.amount-input-wrapper input:focus {
+  border: none;
+  box-shadow: none;
+}
+
+.form-hint {
+  margin: 0;
+  color: #98a2b3;
+  font-size: 12px;
+}
+
+.submit-transaction-button {
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0d9488;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-transaction-button:hover {
+  background: #0f766e;
+}
+
+@media (max-width: 600px) {
+  .transaction-page {
+    padding: 24px 16px;
+  }
+
+  .transaction-form {
+    padding: 22px 18px;
+  }
+
+  .transaction-page-header h1 {
+    font-size: 22px;
+  }
+}
+
+/* =====================================
+   TRANSACTION FORM - THEME SUPPORT
+   ===================================== */
+
+.transaction-page {
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+/* Back button */
+.back-button {
+  color: var(--text-secondary);
+}
+
+/* Page heading */
+.transaction-page-header h1 {
+  color: var(--text-primary);
+}
+
+.transaction-page-header p {
+  color: var(--text-secondary);
+}
+
+/* Transaction form */
+.transaction-form {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+/* Labels */
+.transaction-form label {
+  color: var(--text-primary);
+}
+
+/* Input fields */
+.transaction-form select,
+.transaction-form input {
+  background: var(--app-bg);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.transaction-form input::placeholder {
+  color: var(--text-secondary);
+}
+
+.transaction-form select:focus,
+.transaction-form input:focus {
+  border-color: #0d9488;
+}
+
+/* Amount input */
+.amount-input-wrapper {
+  background: var(--app-bg);
+  border-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.amount-input-wrapper input {
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.amount-input-wrapper input:focus {
+  background: transparent;
+}
+
+.form-hint {
+  color: var(--text-secondary);
+}
+
+/* Submit button */
+.submit-transaction-button {
+  color: #ffffff;
+}
+
+/* Theme transitions */
+.transaction-form,
+.transaction-form input,
+.transaction-form select,
+.amount-input-wrapper {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}

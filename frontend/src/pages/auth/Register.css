@@ -1,0 +1,32 @@
+
+.register-card {
+  max-width: 460px;
+}
+
+.register-card .auth-icon {
+  margin-bottom: 18px;
+}
+
+.register-card .auth-subtitle {
+  margin-bottom: 25px;
+}
+
+.register-card .auth-form-group {
+  margin-bottom: 17px;
+}
+
+.auth-success {
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+}
